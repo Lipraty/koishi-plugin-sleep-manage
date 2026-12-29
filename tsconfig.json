@@ -5,6 +5,7 @@
     "target": "es2020",
     "module": "commonjs",
     "moduleResolution": "node",
+    "resolveJsonModule": true,
     "declaration": true,
     "composite": true,
     "incremental": true,
@@ -16,6 +17,7 @@
     "jsxImportSource": "@satorijs/element"
   },
   "include": [
-    "src"
+    "src",
+    "src/locales/*.json"
   ]
 }

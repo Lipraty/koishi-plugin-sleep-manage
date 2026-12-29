@@ -1,6 +1,6 @@
 import { Bot, Context, Fragment, Schema, Session } from 'koishi'
 
-import zhCN from './locales/zh-cn.yml'
+import zhCN from './locales/zh-cn.json'
 
 import {
   Config as SleepConfig,
