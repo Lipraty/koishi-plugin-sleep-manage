@@ -41,7 +41,7 @@ Just like communicating with a human, say `早安` / `晚安` to the Bot!
 - `晚安` - Say good night to the Bot indicating that you are asleep.
 
 > Trigger words and time ranges are configurable. All reply texts live in
-> `src/locales/zh-cn.yml` as `<random>` lists, not in the config page.
+> `src/locales/zh-cn.json` as `<random>` lists, not in the config page.
 
 ### Reply slots
 
